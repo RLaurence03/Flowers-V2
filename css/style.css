@@ -46,7 +46,6 @@ body {
 
 .flowers {
   position: relative;
-  color: pink;
   transform: scale(0.9);
 }
 
@@ -55,7 +54,6 @@ body {
   bottom: 10vmin;
   transform-origin: bottom center;
   z-index: 10;
-  color: pink;
   --fl-speed: 0.8s;
 }
 
