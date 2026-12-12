@@ -1213,27 +1213,27 @@ body {
   animation-play-state: paused !important;
 }
 .flower__leaf {
-  background-color: #FFB6C1 !important;
+  background-color: #FF1493 !important;
   background-image: linear-gradient(
     to top,
-    #FFB6C1,
-    #FFD1DC
+    #FF1493,
+    #FF69B4
   ) !important;
 }
 
 .flower__leafs::after {
-  background-color: #FFB6C1 !important;
+  background-color: #FF1493 !important;
 }
 
 .flower__white-circle {
-  background-color: #FFB6C1 !important;
+  background-color: #FF1493 !important;
 }
 
 .flower__white-circle::after {
   background-image: linear-gradient(
     90deg,
-    #FFD1DC,
-    #FFB6C1
+    #FF69B4,
+    #FF1493
   ) !important;
 }
 /*# sourceMappingURL=style.css.map */
